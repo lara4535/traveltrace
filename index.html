@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102b36" />
+    <meta
+      name="description"
+      content="行迹，一款把照片、故事、地图、交通、美食与旅行花费收在一起的安卓 APP。整理旅途照片，写下当时的感受，回看自己的旅行。"
+    />
+    <meta property="og:title" content="行迹 TravelTrace · 把旅途留成故事" />
+    <meta
+      property="og:description"
+      content="照片有了故事，足迹有了来处。用行迹记录属于你的旅行。安卓 APP。"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://lara4535.github.io/traveltrace/" />
+    <title>行迹 TravelTrace · 把旅途留成故事｜安卓 APP</title>
+    <link rel="icon" type="image/png" href="/traveltrace/assets/app-icon.png?v=balanced-7e67723" />
+    <link
+      rel="preload"
+      as="font"
+      href="/traveltrace/assets/traveltrace-display.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/traveltrace/assets/mountain-dawn.webp"
+      media="(min-width: 769px)"
+    />
+    <link rel="stylesheet" href="/traveltrace/style.css" />
+    <script src="/traveltrace/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <header class="site-header" id="top">
+      <div class="nav-shell wrap">
+        <a class="brand" href="/traveltrace/" aria-label="行迹首页"
+          ><img
+            src="/traveltrace/assets/app-icon.png?v=balanced-7e67723"
+            width="40"
+            height="40"
+            alt=""
+          /><span>行迹<small>TRAVELTRACE</small></span></a
+        >
+        <nav class="desktop-nav" aria-label="主导航">
+          <a href="#experience">记录旅途</a><a href="#footprints">回看足迹</a
+          ><a href="#features">全部功能</a>
+        </nav>
+        <a
+          class="button button-small button-light nav-download"
+          href="#download"
+          >获取安卓 APP</a
+        >
+      </div>
+      <div class="reading-progress" aria-hidden="true"><span></span></div>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <picture class="hero-landscape"
+          ><source
+            media="(max-width: 600px)"
+            srcset="/traveltrace/assets/mountain-dawn-mobile.webp" />
+          <img
+            src="/traveltrace/assets/mountain-dawn.webp"
+            width="1942"
+            height="809"
+            alt=""
+            fetchpriority="high"
+        /></picture>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content wrap">
+          <div class="hero-copy">
+            <p class="eyebrow light">
+              行迹 · 你的旅行手记 <span class="platform-label">安卓 APP</span>
+            </p>
+            <h1 id="hero-title">把旅途<br />留成<span>故事</span></h1>
+            <p class="hero-intro">照片、足迹，还有那天的心情。</p>
+            <div class="hero-actions">
+              <a
+                class="button button-warm"
+                data-apk
+                href="https://github.com/lara4535/traveltrace/releases/latest/download/traveltrace.apk"
+                download="traveltrace.apk"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4" /></svg
+                >下载安卓安装包</a
+              ><a class="text-link light" href="#experience"
+                >看看行迹能做什么</a
+              >
+            </div>
+            <p class="download-meta hero-meta" data-release aria-live="polite">
+              Android · APK 直接下载
+            </p>
+          </div>
+          <div class="hero-product">
+            <div class="orbit-label">
+              <span class="tiny-line"></span>一场日出，一篇故事
+            </div>
+            <div class="phone hero-phone">
+              <div class="phone-screen">
+                <svg
+                  viewBox="581 466 403 895"
+                  role="img"
+                  aria-label="行迹故事界面：天先亮在山尖，展示雪山照片、日期、地点与旅行文字"
+                >
+                  <image
+                    href="/traveltrace/assets/journey-story.webp"
+                    width="1080"
+                    height="1440"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="memory-note">
+              <svg class="icon" aria-hidden="true">
+                <use href="/traveltrace/assets/icons.svg#pin" />
+              </svg>
+              <div>德钦 · 卡瓦格博<small>把这一刻，留在行迹里</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-bottom wrap">
+          <a href="#experience" class="scroll-cue"
+            ><span class="mouse" aria-hidden="true"></span>向下，重走一段旅途</a
+          ><span class="hero-coordinate">山海很远 · 回忆很近</span>
+        </div>
+      </section>
+      <div class="capability-strip" aria-label="核心功能">
+        <div class="wrap capability-inner">
+          <a href="#experience"
+            ><svg class="icon" aria-hidden="true">
+              <use href="/traveltrace/assets/icons.svg#photo" /></svg
+            >照片与故事</a
+          >
+          <a href="#footprints"
+            ><svg class="icon" aria-hidden="true">
+              <use href="/traveltrace/assets/icons.svg#pin" /></svg
+            >旅行与地图</a
+          >
+          <a href="#everyday"
+            ><svg class="icon" aria-hidden="true">
+              <use href="/traveltrace/assets/icons.svg#plane" /></svg
+            >交通与美食</a
+          >
+          <a href="#expenses"
+            ><svg class="icon" aria-hidden="true">
+              <use href="/traveltrace/assets/icons.svg#receipt" /></svg
+            >旅行账本</a
+          >
+          <a href="#organize"
+            ><svg class="icon" aria-hidden="true">
+              <use href="/traveltrace/assets/icons.svg#calendar" /></svg
+            >智能整理</a
+          >
+        </div>
+      </div>
+      <section
+        class="experience section-space wrap"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
+        <div class="section-heading centered">
+          <p class="eyebrow">不止收藏风景</p>
+          <h2 id="experience-title">
+            照片记得那座山<br /><span class="muted-heading"
+              >你还记得当时的自己</span
+            >
+          </h2>
+          <p>从一张照片开始，把日期、地点和感受，写成属于你的故事。</p>
+        </div>
+        <div class="demo-tabs" role="tablist" aria-label="浏览应用界面" hidden>
+          <button
+            type="button"
+            role="tab"
+            id="tab-story"
+            aria-controls="demo-detail"
+            aria-selected="true"
+            data-demo="story"
+          >
+            写下故事
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-photos"
+            aria-controls="demo-detail"
+            aria-selected="false"
+            tabindex="-1"
+            data-demo="photos"
+          >
+            挑选照片
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-editor"
+            aria-controls="demo-detail"
+            aria-selected="false"
+            tabindex="-1"
+            data-demo="editor"
+          >
+            整理成篇
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-expenses"
+            aria-controls="demo-detail"
+            aria-selected="false"
+            tabindex="-1"
+            data-demo="expenses"
+          >
+            回看花费
+          </button>
+        </div>
+        <div class="experience-stage">
+          <div class="scene scene-dawn" aria-hidden="true">
+            <svg viewBox="0 560 548 880" preserveAspectRatio="xMidYMid slice">
+              <image
+                href="/traveltrace/assets/journey-photos.webp"
+                width="1080"
+                height="1440"
+              /></svg
+            ><span>天还青着</span>
+          </div>
+          <div class="experience-device">
+            <div class="phone demo-phone">
+              <div class="phone-screen" id="demo-screen">
+                <svg
+                  viewBox="581 466 403 895"
+                  role="img"
+                  aria-label="行迹故事详情界面，雪山照片与旅行文字"
+                  id="demo-image"
+                >
+                  <image
+                    href="/traveltrace/assets/journey-story.webp"
+                    width="1080"
+                    height="1440"
+                  />
+                </svg>
+              </div>
+            </div>
+            <button class="zoom-button" id="open-poster" type="button" hidden>
+              <svg class="icon" aria-hidden="true">
+                <use href="/traveltrace/assets/icons.svg#search" /></svg
+              >查看大图
+            </button>
+          </div>
+          <div class="scene scene-sunrise" aria-hidden="true">
+            <svg
+              viewBox="512 398 568 1042"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <image
+                href="/traveltrace/assets/journey-editor.webp"
+                width="1080"
+                height="1440"
+              /></svg
+            ><span>山尖先红了一点</span>
+          </div>
+          <span class="scene-caption">云南旅行手记 · 来自行迹宣传素材</span>
+        </div>
+        <div class="demo-controls">
+          <div
+            class="demo-detail"
+            id="demo-detail"
+            role="tabpanel"
+            aria-labelledby="tab-story"
+            tabindex="0"
+          >
+            <h3 id="demo-title">让照片和文字一起留下来</h3>
+            <p id="demo-description">
+              记录故事的日期与地点，选一张喜欢的封面，再写下只有你记得的细节。
+            </p>
+          </div>
+          <noscript
+            ><p class="plain-note">
+              <a href="/traveltrace/assets/journey-photos.webp">查看选图界面</a>
+              ·
+              <a href="/traveltrace/assets/journey-editor.webp">查看编辑界面</a>
+              ·
+              <a href="/traveltrace/assets/journey-expenses.webp"
+                >查看费用界面</a
+              >
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section
+        class="footprints section-space"
+        id="footprints"
+        aria-labelledby="footprints-title"
+      >
+        <div class="wrap footprint-grid">
+          <div class="feature-copy">
+            <p class="eyebrow">旅行专辑 × 足迹地图</p>
+            <h2 id="footprints-title">
+              散落的瞬间<br />连成你的<span class="teal">世界</span>
+            </h2>
+            <p>
+              一趟旅行，一本专辑。照片与故事沿时间线展开，也在地图上留下各自的位置。
+            </p>
+            <ul class="quiet-list">
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#calendar" /></svg
+                ><span>按年份回看，按标题查找</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#photo" /></svg
+                ><span>自选封面，让每趟旅行有自己的模样</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#pin" /></svg
+                ><span>从照片位置，找回去过的地方</span>
+              </li>
+            </ul>
+          </div>
+          <div class="map-demo">
+            <div class="map-top">
+              <span>日照金山</span><small>旅行回看示意</small>
+            </div>
+            <svg
+              class="map-art"
+              viewBox="0 0 700 550"
+              fill="none"
+              aria-hidden="true"
+            >
+              <defs>
+                <pattern
+                  id="map-grid"
+                  width="38"
+                  height="38"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <path d="M38 0H0V38" stroke="#c9d5ce" stroke-width=".65" />
+                </pattern>
+              </defs>
+              <rect width="700" height="550" fill="url(#map-grid)" />
+              <g stroke="#c9d2c6" stroke-width="1.1" opacity=".65">
+                <path
+                  d="M-60 70Q80-60 160 70T330 90T540 40T770 90M-60 90Q80-40 160 90T330 110T540 60T770 110M-60 110Q80-20 160 110T330 130T540 80T770 130M-60 130Q80 0 160 130T330 150T540 100T770 150M-60 150Q80 20 160 150T330 170T540 120T770 170M-60 170Q80 40 160 170T330 190T540 140T770 190"
+                />
+                <path
+                  d="M-90 430Q90 220 180 400T400 420T610 320T790 410M-90 450Q90 240 180 420T400 440T610 340T790 430M-90 470Q90 260 180 440T400 460T610 360T790 450M-90 490Q90 280 180 460T400 480T610 380T790 470M-90 510Q90 300 180 480T400 500T610 400T790 490"
+                />
+              </g>
+              <path
+                d="M430-20C340 100 460 140 390 230S220 330 285 430S240 520 205 580"
+                stroke="#aecac7"
+                stroke-width="19"
+                opacity=".55"
+              />
+              <path
+                d="M567 133C580 290 425 435 294 407S245 330 240 270S235 180 174 138"
+                stroke="#fff"
+                stroke-width="7"
+              />
+              <path
+                class="map-route"
+                d="M567 133C580 290 425 435 294 407S245 330 240 270S235 180 174 138"
+                stroke="#157c76"
+                stroke-width="2.5"
+                stroke-dasharray="5 8"
+              />
+            </svg>
+            <div class="map-stops" aria-label="切换旅行地点">
+              <button
+                type="button"
+                class="map-stop stop-nanjing"
+                data-stop="nanjing"
+                aria-pressed="false"
+              >
+                <span class="map-dot"></span><span>南京</span></button
+              ><button
+                type="button"
+                class="map-stop stop-kunming"
+                data-stop="kunming"
+                aria-pressed="false"
+              >
+                <span class="map-dot"></span><span>昆明</span></button
+              ><button
+                type="button"
+                class="map-stop stop-shangrila"
+                data-stop="shangrila"
+                aria-pressed="false"
+              >
+                <span class="map-dot"></span><span>香格里拉</span></button
+              ><button
+                type="button"
+                class="map-stop stop-deqin"
+                data-stop="deqin"
+                aria-pressed="true"
+              >
+                <span class="map-dot"></span><span>德钦</span>
+              </button>
+            </div>
+            <div class="map-memory" aria-live="polite">
+              <svg
+                viewBox="0 160 550 650"
+                preserveAspectRatio="xMidYMid slice"
+                role="img"
+                aria-label="日照金山照片"
+                id="map-photo"
+              >
+                <image
+                  href="/traveltrace/assets/journey-story.webp"
+                  width="1080"
+                  height="1440"
+                />
+              </svg>
+              <div>
+                <small id="map-memory-date">11.10 · 德钦</small>
+                <h3 id="map-memory-title">天先亮在山尖</h3>
+                <p id="map-memory-copy">从天青，到粉色，再到整座金山。</p>
+              </div>
+            </div>
+            <span class="map-note">地点与路线为示意 · 非导航地图</span>
+          </div>
+        </div>
+      </section>
+      <section
+        class="everyday section-space wrap"
+        id="everyday"
+        aria-labelledby="everyday-title"
+      >
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">那些小事也值得记得</p>
+            <h2 id="everyday-title">
+              怎么到的 吃了什么<br /><span class="muted-heading"
+                >都在这趟故事里</span
+              >
+            </h2>
+          </div>
+          <p>
+            长途的航班，街边的一碗米线。<br />把行程与味道，记在它们发生的那一天。
+          </p>
+        </div>
+        <div class="everyday-grid">
+          <article class="travel-card">
+            <div class="card-heading">
+              <svg class="icon" aria-hidden="true">
+                <use href="/traveltrace/assets/icons.svg#plane" /></svg
+              ><span>一路怎么走</span>
+            </div>
+            <div
+              class="ticket"
+              aria-label="交通记录功能示意：南京经昆明到香格里拉，同一笔机票付款关联多个航段"
+            >
+              <div class="ticket-top">
+                <span>去程机票</span><span class="demo-tag">功能示意</span>
+              </div>
+              <div class="ticket-route">
+                <div>
+                  <small>出发</small><strong>南京</strong><span>NANJING</span>
+                </div>
+                <div class="flight-path">
+                  <span></span
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="/traveltrace/assets/icons.svg#plane" /></svg
+                  ><span></span>
+                </div>
+                <div>
+                  <small>抵达</small><strong>香格里拉</strong
+                  ><span>SHANGRI-LA</span>
+                </div>
+              </div>
+              <div class="ticket-transfer">
+                <span>经停昆明</span><span>2 个航段 · 1 笔付款</span>
+              </div>
+              <div class="ticket-bottom">
+                <span>多个航段，串成一段行程</span
+                ><svg
+                  class="ticket-barcode"
+                  viewBox="0 0 85 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M1 0v24m4-24v24m3-24v24m5-24v24m2-24v24m6-24v24m4-24v24m2-24v24m6-24v24m3-24v24m5-24v24m4-24v24m6-24v24m2-24v24m4-24v24m6-24v24m3-24v24m6-24v24m4-24v24"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+            </div>
+            <h3>从第一程记到最后一站</h3>
+            <p>
+              路线、时间、班次与费用一起记。联程机票可关联多个故事，同一笔付款只计一次。
+            </p>
+            <ul class="transport-types" aria-label="八种交通方式">
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#plane" /></svg
+                >飞机
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#train" /></svg
+                >火车
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#coach" /></svg
+                >长途汽车
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#ferry" /></svg
+                >轮船
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#metro" /></svg
+                >地铁
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#bus" /></svg
+                >公交
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#taxi" /></svg
+                >打车
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#drive" /></svg
+                >自驾
+              </li>
+            </ul>
+          </article>
+          <article class="food-card">
+            <div class="food-visual">
+              <svg
+                viewBox="601 701 374 252"
+                preserveAspectRatio="xMidYMid slice"
+                role="img"
+                aria-label="宣传素材中的昆明小锅米线"
+              >
+                <image
+                  href="/traveltrace/assets/journey-food.webp"
+                  width="1080"
+                  height="1440"
+                /></svg
+              ><span class="food-location"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#pin" /></svg
+                >昆明的晚饭</span
+              >
+            </div>
+            <div class="food-copy">
+              <p class="eyebrow">一路什么味</p>
+              <h3>风景有照片 味道有记忆</h3>
+              <p>
+                记下名称、菜品、口味和感受，配上照片与价格。下一次想起它，细节还在。
+              </p>
+              <div class="food-tags">
+                <span>菜品照片</span><span>口味短评</span
+                ><span>整餐 / 单道价格</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section
+        class="expenses section-space"
+        id="expenses"
+        aria-labelledby="expenses-title"
+      >
+        <div class="wrap expense-grid">
+          <div class="expense-visual">
+            <div class="expense-halo" aria-hidden="true"></div>
+            <div class="phone expense-phone">
+              <div class="phone-screen">
+                <svg
+                  viewBox="574 400 423 935"
+                  role="img"
+                  aria-label="行迹旅行费用界面：日照金山旅行，共记录人民币2528元，其中交通2046元、美食482元"
+                >
+                  <image
+                    href="/traveltrace/assets/journey-expenses.webp"
+                    width="1080"
+                    height="1440"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="expense-note">
+              <svg class="icon" aria-hidden="true">
+                <use href="/traveltrace/assets/icons.svg#receipt" /></svg
+              ><span>随手记下<br /><strong>回头一目了然</strong></span>
+            </div>
+          </div>
+          <div class="feature-copy expense-copy">
+            <p class="eyebrow light">旅行账本</p>
+            <h2 id="expenses-title">
+              尽兴出发<br /><span class="gold">回来心里有数</span>
+            </h2>
+            <p>
+              车票和饭钱随手记，已记录的花费自动汇总。从一篇故事到整趟旅行，每笔明细都有来处。
+            </p>
+            <div class="expense-facts">
+              <div>
+                <strong>故事 / 旅行</strong><span>两种范围，随时回看</span>
+              </div>
+              <div>
+                <strong>交通 / 美食</strong><span>分类汇总，查到每一笔</span>
+              </div>
+              <div>
+                <strong>不同币种</strong><span>分别统计，不自动换算</span>
+              </div>
+            </div>
+            <p class="small-note">
+              界面金额来自宣传示例，汇总范围为已记录的交通与美食费用。
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="organize section-space wrap"
+        id="organize"
+        aria-labelledby="organize-title"
+      >
+        <div class="organize-grid">
+          <div class="feature-copy">
+            <p class="eyebrow">智能整理照片</p>
+            <h2 id="organize-title">
+              拍了很多<br />整理可以<span class="teal">轻一点</span>
+            </h2>
+            <p>
+              批量选照片，依据时间与地点信息分组。合并、移动、改日期，把一堆照片整理成一篇篇故事草稿。
+            </p>
+            <ul class="quiet-list">
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#photo" /></svg
+                ><span>照片在本机分析，不上传原图</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#calendar" /></svg
+                ><span>自动分组后，仍可自由调整</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#heart" /></svg
+                ><span>保留整理草稿，下次接着来</span>
+              </li>
+            </ul>
+          </div>
+          <div class="organize-demo" id="organize-demo">
+            <div class="organize-demo-head">
+              <span id="organize-state" aria-live="polite"
+                >旅途里的零散瞬间</span
+              ><span class="demo-tag">交互示意</span>
+            </div>
+            <div class="photo-sort-stage" aria-hidden="true">
+              <div class="sort-group group-one">
+                <span>昆明 · 一碗米线</span>
+              </div>
+              <div class="sort-group group-two">
+                <span>德钦 · 等一场日出</span>
+              </div>
+              <div class="sort-photo sort-a">
+                <svg
+                  viewBox="601 701 374 252"
+                  preserveAspectRatio="xMidYMid slice"
+                >
+                  <image
+                    href="/traveltrace/assets/journey-food.webp"
+                    width="1080"
+                    height="1440"
+                  />
+                </svg>
+              </div>
+              <div class="sort-photo sort-c">
+                <svg
+                  viewBox="0 600 545 820"
+                  preserveAspectRatio="xMidYMid slice"
+                >
+                  <image
+                    href="/traveltrace/assets/journey-photos.webp"
+                    width="1080"
+                    height="1440"
+                  />
+                </svg>
+              </div>
+              <div class="sort-photo sort-d">
+                <svg
+                  viewBox="512 400 568 1040"
+                  preserveAspectRatio="xMidYMid slice"
+                >
+                  <image
+                    href="/traveltrace/assets/journey-editor.webp"
+                    width="1080"
+                    height="1440"
+                  />
+                </svg>
+              </div>
+              <div class="sort-photo sort-e">
+                <svg
+                  viewBox="0 160 550 660"
+                  preserveAspectRatio="xMidYMid slice"
+                >
+                  <image
+                    href="/traveltrace/assets/journey-story.webp"
+                    width="1080"
+                    height="1440"
+                  />
+                </svg>
+              </div>
+            </div>
+            <button
+              class="button button-primary organize-trigger"
+              id="organize-trigger"
+              type="button"
+              aria-pressed="false"
+              hidden
+            >
+              看看整理后的样子</button
+            ><noscript
+              ><p class="plain-note">
+                批量选图 → 自动分组 → 手动调整 → 生成故事草稿
+              </p></noscript
+            >
+          </div>
+        </div>
+      </section>
+      <section
+        class="features section-space"
+        id="features"
+        aria-labelledby="features-title"
+      >
+        <div class="wrap features-layout">
+          <div class="feature-heading">
+            <p class="eyebrow">完整功能一眼看清</p>
+            <h2 id="features-title">把旅行记完整<br />也把记录照顾好</h2>
+            <p>从出发，到回味。<br />需要的细节，都有自己的位置。</p>
+            <img
+              src="/traveltrace/assets/app-icon.png?v=balanced-7e67723"
+              width="160"
+              height="160"
+              alt="行迹应用图标"
+              loading="lazy"
+            />
+          </div>
+          <div class="feature-list">
+            <details open>
+              <summary>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#photo" /></svg
+                ><span>旅行专辑与故事手记</span
+                ><span class="detail-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="feature-content">
+                <p>
+                  新建与管理旅行专辑，按年份筛选、按标题搜索；自定义旅行封面和背景，在时间线上回看故事。
+                </p>
+                <p>
+                  用标题、日期、地点、文字与多张照片记录故事，选择故事封面，随时编辑、预览与管理。
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#pin" /></svg
+                ><span>足迹地图与照片管理</span
+                ><span class="detail-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="feature-content">
+                <p>
+                  在总览地图和单次旅行地图查看已记录的照片位置，结合旅行内容回看足迹。
+                </p>
+                <p>
+                  批量添加照片、全屏预览、查看拍摄信息，修改记录中的日期与位置，为没有位置信息的照片补充地点。
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#calendar" /></svg
+                ><span>智能整理与草稿</span
+                ><span class="detail-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="feature-content">
+                <p>
+                  批量选图，在本机依据照片时间、地点信息生成分组；支持重命名、合并分组、移动照片和批量改日期。
+                </p>
+                <p>
+                  整理草稿可继续编辑，确认后生成故事草稿。照片日期与故事日期可以分别调整。
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#plane" /></svg
+                ><span>八种交通与多段行程</span
+                ><span class="detail-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="feature-content">
+                <p>
+                  支持飞机、火车、长途汽车、轮船、地铁、公交、打车和自驾，记录起终点、日期、时间、班次、备注与费用。
+                </p>
+                <p>
+                  多个路段可归入同一行程，航段可关联同趟旅行中的不同故事；关联同一笔付款时，旅行账本不重复计费。
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <svg class="icon" aria-hidden="true">
+                  <use href="/traveltrace/assets/icons.svg#food" /></svg
+                ><span>美食记录与旅行费用</span
+                ><span class="detail-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="feature-content">
+                <p>
+                  记录名称、菜品、照片、口味与感受，可填写整餐实付或单道价格；整餐实付优先，没有实付时合计已填菜品价格。
+                </p>
+                <p>
+                  查看一篇故事或整趟旅行的费用，按交通、美食分类并打开原始记录。不同币种分别统计，不自动换算。
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6l-8-3Z" />
+                  <path d="m8 12 3 3 5-6" /></svg
+                ><span>本机数据、备份与恢复</span
+                ><span class="detail-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="feature-content">
+                <p>
+                  查看本机旅行、照片与故事数量，管理照片和定位权限，了解原图存储与删除影响。
+                </p>
+                <p>
+                  导出轻量备份，导入前预览内容，自动匹配或手动关联照片。备份包含旅行记录、照片关联及自定义裁切图，<strong>不包含相册原图</strong>；换机时需另行迁移原图。
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section
+        class="download-section section-space"
+        id="download"
+        aria-labelledby="download-title"
+      >
+        <picture class="download-landscape" aria-hidden="true"
+          ><source
+            media="(max-width: 768px)"
+            srcset="/traveltrace/assets/mountain-dawn-small.webp" />
+          <img
+            src="/traveltrace/assets/mountain-dawn.webp"
+            width="1942"
+            height="809"
+            alt=""
+            loading="lazy"
+        /></picture>
+        <div class="wrap download-content">
+          <img
+            class="download-icon"
+            src="/traveltrace/assets/app-icon.png?v=balanced-7e67723"
+            width="64"
+            height="64"
+            alt=""
+            loading="lazy"
+          />
+          <p class="eyebrow light">行迹 TRAVELTRACE · 安卓 APP</p>
+          <h2 id="download-title">下一段故事<br />从你的出发开始</h2>
+          <a
+            class="button button-warm"
+            id="download-button"
+            data-apk
+            href="https://github.com/lara4535/traveltrace/releases/latest/download/traveltrace.apk"
+            download="traveltrace.apk"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4" /></svg
+            >下载安卓安装包</a
+          >
+          <p
+            class="download-meta"
+            id="download-meta"
+            data-release
+            aria-live="polite"
+          >
+            Android · APK 直接下载
+          </p>
+          <details class="install-help">
+            <summary>
+              安装说明<span class="detail-toggle" aria-hidden="true"></span>
+            </summary>
+            <div>
+              <ol>
+                <li>用安卓手机浏览器下载 APK 安装包。</li>
+                <li>在下载列表中打开文件，按系统提示完成安装。</li>
+                <li>打开行迹，新建旅行，添加你的照片与故事。</li>
+              </ol>
+              <p>在微信等应用内无法下载时，可通过菜单选择“在浏览器中打开”。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-main">
+        <a class="brand footer-brand" href="#main" aria-label="回到首页顶部"
+          ><img
+            src="/traveltrace/assets/app-icon.png?v=balanced-7e67723"
+            width="32"
+            height="32"
+            alt=""
+          /><span>行迹<small>TRAVELTRACE</small></span></a
+        >
+        <p>把旅途留成故事</p>
+        <a href="#features">全部功能</a>
+      </div>
+      <div class="wrap footer-fine">
+        <span>页面界面图来自行迹宣传素材 · 雪山背景为创意生成</span
+        ><a href="/traveltrace/assets/lucide-license.txt">图标许可</a>
+      </div>
+    </footer>
+    <dialog
+      class="poster-dialog"
+      id="poster-dialog"
+      aria-labelledby="poster-title"
+    >
+      <div class="dialog-toolbar">
+        <h2 id="poster-title">行迹 故事手记</h2>
+        <button class="dialog-close" type="button" aria-label="关闭大图">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg>
+        </button>
+      </div>
+      <div class="poster-artwork">
+        <img
+          id="poster-image"
+          src="/traveltrace/assets/journey-story.webp"
+          width="1080"
+          height="1440"
+          alt="行迹故事手记宣传图"
+          loading="lazy"
+        />
+        <img
+          class="poster-brand-icon"
+          src="/traveltrace/assets/app-icon.png?v=balanced-7e67723"
+          width="68"
+          height="68"
+          alt=""
+        />
+      </div>
+    </dialog>
+  </body>
+</html>
